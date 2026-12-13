@@ -788,6 +788,66 @@ tr:hover td {
 
 
 /* =========================================================
+   SHOP TRAIL — capstone feature
+   ========================================================= */
+
+.shoptrail-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.shoptrail-cover {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: var(--ink);
+}
+
+.shoptrail-title {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.15rem;
+    line-height: 1.5;
+
+    color: var(--paper);
+}
+
+.shoptrail-tagline {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--gold);
+}
+
+.shoptrail-layout div p {
+    margin-bottom: 12px;
+
+    color: var(--paper-dim);
+}
+
+.shoptrail-layout div p.shoptrail-title,
+.shoptrail-layout div p.shoptrail-tagline {
+    margin-bottom: 14px;
+}
+
+.shoptrail-layout strong {
+    color: var(--paper);
+}
+
+.shoptrail-layout .btn {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
    CONTACT FORM
    ========================================================= */
 
@@ -948,6 +1008,10 @@ footer p {
     }
 
     .academics-list {
+        grid-template-columns: 1fr;
+    }
+
+    .shoptrail-layout {
         grid-template-columns: 1fr;
     }
 
